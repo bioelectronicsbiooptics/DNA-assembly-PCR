@@ -1,0 +1,14 @@
+*.fastq*
+*.fq
+*.fq.gz
+*.ab1
+*.seq
+*.sanger
+*.scf
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+results/
+decoded_100bp_v4/
+dna_sequences_100bp_v4/
